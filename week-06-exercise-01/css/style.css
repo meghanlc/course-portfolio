@@ -92,16 +92,16 @@ code {
 .nav-simple a {
   display: block;
   padding: 8px 16px;
-  color: #0066CC;
+  color: #6B4E71;
   text-decoration: none;
-  background-color: #fafafa;
-  border: 1px solid rgba(0, 0, 0, 0.25);
+  background-color: #E8DFF0;
+  border: 1px solid #6B4E71;
+  border-radius: 6px;
   transition: background-color 0.3s ease, color 0.3s ease;
 }
 
-.nav-simple a:hover {
-  background-color: #0066CC;
-  color: #ffffff;
+.nav-horizontal a:hover {
+  color: #E8DFF0;
 }
 
 .nav-simple+main {
@@ -113,7 +113,7 @@ code {
   top: 0;
   left: 0;
   right: 0;
-  background-color: #333333;
+  background-color: #486254;
   padding: 0 32px;
   box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
   z-index: 1000;
@@ -147,15 +147,47 @@ code {
   margin-top: 80px;
 }
 
-.nav-custom {}
+.nav-centered {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  background-color: #C5D5C0;
+  padding: 16px;
+}
 
-.nav-custom ul {}
+.nav-centered ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 16px;
+}
 
-.nav-custom li {}
+.nav-centered li {
+  margin-bottom: 0;
+}
 
-.nav-custom a {}
+.nav-centered a {
+  display: block;
+  padding: 8px 20px;
+  color: #6B4E71;
+  background-color: #E8DFF0;
+  text-decoration: none;
+  border-radius: 20px;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
 
-.nav-custom a:hover {}
+.nav-centered a:hover {
+  background-color: #6B4E71;
+  color: #ffffff;
+}
+
+.nav-centered + main {
+  margin-top: 100px;
+}
 
 @media (width >=480px) {}
 
